@@ -1,0 +1,12 @@
+Welcome to the esdaq system wiki!
+
+Features
+* USB Connection
+* Easy-to-use AT command set. It's open!
+* 13 Channel digital input/output
+* 8 Channel ±10V, 12-bits analog input
+* 2 Channel 0-3.3V 12-bits analog output
+
+Libraries
+* LabVIEW VI set
+* Visual Studio .NET

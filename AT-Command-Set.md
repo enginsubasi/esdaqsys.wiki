@@ -1,10 +1,25 @@
 All lines end with \r\n
 
-## Command set
+# Command set
+
+## Generic
+
 ### Control query
 ->AT
 
 <-OK
+
+### Reset
+->AT+RST
+
+<-OK
+
+### Bootloader trigger
+->AT+BFCLR
+
+<-OK
+
+## Data Acquisition
 
 ### Digital write
 ->AT+DW=1-1,4-0,3-1 (Channel numbers and values)

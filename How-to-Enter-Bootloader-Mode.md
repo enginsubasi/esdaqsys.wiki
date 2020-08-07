@@ -19,3 +19,4 @@ If you encountered any problem, you can try hardware bootloader mode trigger act
 * Power on esdaq. Plug to USB.
 * NOW it must be in the bootloader mode. You can connect with bootloader application.
 
+![](https://github.com/enginsubasi/esdaqsys/blob/master/img/esdaq3d.PNG)

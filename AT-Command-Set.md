@@ -7,6 +7,21 @@ All lines end with \r\n
 <-OK
 
 ### Digital write
-->AT+DW=1-1,4-0,3-1
+->AT+DW=1-1,4-0,3-1 (Channel numbers and values)
 
 <-OK
+
+### Digital read
+->AT+DR=0,5,9 (Channel numbers)
+
+<-+DR=0-1,5-1,9-0 (Channel numbers and values)
+
+### Analog write
+->AT+AW=1-555,2-1020 (Channel numbers and values)
+
+<-OK
+
+### Analog read
+->AT+AR=1,2,6 (Channel numbers)
+
+<-+AR=1-300,2-900,3-3000 (Channel numbers and values)

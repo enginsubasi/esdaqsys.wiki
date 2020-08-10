@@ -12,3 +12,8 @@ Features
 Libraries
 * LabVIEW VI set
 * Visual Studio .NET
+
+Electrical Specifications
+* DIO lines protecting with PTC and TVS diode.
+* Analog lines has high impedance. Wide voltage input range.
+* Analog output has output resistance to limit output current.

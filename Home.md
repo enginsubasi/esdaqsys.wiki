@@ -7,9 +7,9 @@ Last version is v100.
 # Features
 * USB Connection
 * Easy-to-use AT command set. It's open!
-* 13 Channel digital input/output
-* 8 Channel ±10V, 12-bits analog input
-* 2 Channel 0-3.3V 12-bits analog output
+* 13 Channel digital input/output 0-3.3 V
+* 8 Channel ±10 V, 12-bits analog input
+* 2 Channel 0-3.3 V 12-bits analog output
 * Complete software control, no jumpers or switches
 * No power supply needed
 

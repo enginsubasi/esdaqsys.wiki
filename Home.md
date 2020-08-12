@@ -1,10 +1,10 @@
-Welcome to the esdaq system wiki!
+# Welcome to the esdaq system wiki!
 
 ![esdaq 3d](https://github.com/enginsubasi/esdaqsys/blob/master/img/esdaq3d.PNG)
 
 Last version is v100.
 
-Features
+# Features
 * USB Connection
 * Easy-to-use AT command set. It's open!
 * 13 Channel digital input/output
@@ -13,11 +13,11 @@ Features
 * Complete software control, no jumpers or switches
 * No power supply needed
 
-Libraries
+# Libraries
 * LabVIEW VI set
 * Visual Studio .NET
 
-Electrical Specifications
+# Electrical Specifications
 * DIO lines protecting with PTC and TVS diode.
 * Analog lines has high impedance. Wide voltage input range.
 * Analog output has output resistance to limit output current.

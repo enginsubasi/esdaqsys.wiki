@@ -2,6 +2,8 @@ Welcome to the esdaq system wiki!
 
 ![esdaq 3d](https://github.com/enginsubasi/esdaqsys/blob/master/img/esdaq3d.PNG)
 
+Last version is v100.
+
 Features
 * USB Connection
 * Easy-to-use AT command set. It's open!

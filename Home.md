@@ -2,7 +2,7 @@
 
 ![esdaq 3d](https://github.com/enginsubasi/esdaqsys/blob/master/img/esdaq3d.PNG)
 
-Last version is v100.
+Last firmware version is v100.
 
 # Features
 * USB Connection

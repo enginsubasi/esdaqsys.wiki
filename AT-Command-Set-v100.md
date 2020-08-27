@@ -21,6 +21,11 @@ All lines end with \r\n
 
 ## Data Acquisition
 
+### Digital direction
+->AT+DD=1-O,4-O,3-I (Channel numbers and types. O: Output, I: Input)
+
+<-OK
+
 ### Digital write
 ->AT+DW=1-1,4-0,3-1 (Channel numbers and values)
 

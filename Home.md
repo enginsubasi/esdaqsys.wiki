@@ -22,4 +22,4 @@ Last firmware version is v100.
 * Analog lines has high impedance. Wide voltage input range.
 * Analog output has output resistance to limit output current.
 
-![esdaq 3d](https://github.com/enginsubasi/esdaqsys/blob/master/img/esdaq3dback.PNG)
+![esdaq 3d](https://github.com/enginsubasi/esdaqsys/blob/master/img/esdaq3d.PNG)

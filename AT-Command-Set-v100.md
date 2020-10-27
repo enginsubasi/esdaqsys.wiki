@@ -15,7 +15,7 @@ All lines end with \r\n
 <-OK
 
 ### Bootloader trigger
-->AT+BFCLR
+->AT+BFSET
 
 <-OK
 

@@ -8,7 +8,7 @@ Last firmware version is v100.
 * USB Connection
 * Easy-to-use AT command set. It's open!
 * 13 Channel protected digital input/output 0-3.3 V
-* 8 Channel ±10 V, 12-bits analog input, directly millivolt outputs.
+* 8 Channel ±10 V, 12-bits analog input, directly millivolt value.
 * 2 Channel 0-3.3 V 3300 step analog output.
 * Complete software control, no jumpers or switches
 * No power supply needed. Directly using via USB.

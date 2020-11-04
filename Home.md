@@ -23,6 +23,5 @@ Last firmware version is v100.
 # Electrical Specifications
 * DIO lines protecting with PTC and TVS diode.
 * Analog lines has high impedance. Wide voltage input range.
-* Analog output has output resistance to limit output current.
 
 ![esdaq 3d](https://github.com/enginsubasi/esdaqsys/blob/master/img/esdaq3dback.PNG)

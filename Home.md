@@ -18,7 +18,7 @@ Last firmware version is v100.
 * Visual Studio .NET
 
 # Drivers
-* [Driver](https://github.com/enginsubasi/esdaqsys/tree/master/drv)
+* [Virtual COM Port Driver](https://github.com/enginsubasi/esdaqsys/tree/master/drv)
 
 # Electrical Specifications
 * DIO lines protecting with PTC and TVS diode.

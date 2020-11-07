@@ -15,7 +15,7 @@ Last firmware version is v100.
 
 # Libraries
 * You can use [AT command set](https://github.com/enginsubasi/esdaqsys/wiki/AT-Command-Set-List) to program your project as speaking with a your digital friend! It is so easy! Library usage is not mandatory.
-* LabVIEW VI set(ready. It sends to purchase persons)
+* LabVIEW VI set (ready. It sends to purchase persons)
 * Visual Studio .NET (on progress)
 
 # Drivers

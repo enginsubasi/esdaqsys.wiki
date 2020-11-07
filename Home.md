@@ -14,8 +14,9 @@ Last firmware version is v100.
 * No power supply needed. Directly using via USB.
 
 # Libraries
-* LabVIEW VI set
-* Visual Studio .NET
+* You can use [AT command set](https://github.com/enginsubasi/esdaqsys/wiki/AT-Command-Set-List) to program your project as speaking with a your digital friend! It is so easy! Library usage is not mandatory.
+* LabVIEW VI set(ready. It sends to purchase persons)
+* Visual Studio .NET (on progress)
 
 # Drivers
 * [Virtual COM Port Driver](https://github.com/enginsubasi/esdaqsys/tree/master/drv)
